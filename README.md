@@ -1,1 +1,1 @@
-# projet-calculatrice
+# Projet Calculatrice## ContexteProjet réalisé à l'EPF pour apprendre à utiliser Git et GitHub.## Objectifs- Créer une calculatrice simple en Python- Suivre l'évolution du projet avec des commits réguliers## Fonctionnalités réalisées- Addition, soustraction, multiplication- Division avec gestion de la division par zéro- Programme principal interactif## Technologies utilisées- Python 3- Spyder- Git et GitHub## UtilisationLancer le fichier main.py
